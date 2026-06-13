@@ -1,0 +1,11 @@
+<div class="sidebar">
+    <h2>USER & MANAGEMENT</h2>
+
+    <a href="dashboard.php">Dashboard</a>
+
+    <a href="user_list.php">User List</a>
+    <a href="add_user.php">Add User</a>
+
+    <a href="patient_list.php">Patient List</a>
+    <a href="add_patient.php">Add Patient</a>
+</div>
